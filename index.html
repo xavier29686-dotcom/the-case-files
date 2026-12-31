@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YNW MELLY | THE CASE FILES</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+ background:#080808;
+ color:white;
+ font-family:Arial,sans-serif;
+}
+header{
+ background:#101010;
+ border-bottom:2px solid #c90019;
+ padding:22px 7%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ flex-wrap:wrap;
+ gap:15px;
+}
+.logo{
+ color:#ed142c;
+ font-size:25px;
+ font-weight:900;
+ letter-spacing:2px;
+}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{
+ color:white;text-decoration:none;
+ font-size:12px;font-weight:bold;
+ transition:.3s;
+}
+nav a:hover{color:#ed142c}
+.hero{
+ min-height:570px;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ text-align:center;
+ padding:70px 20px;
+ background:
+ linear-gradient(#0009,#000e),
+ url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1600&q=80') center/cover;
+ border-bottom:3px solid #b90018;
+}
+.hero-content{max-width:850px}
+.tag{
+ color:#ff263e;
+ letter-spacing:5px;
+ font-size:13px;
+ font-weight:bold;
+}
+h1{
+ font-size:clamp(45px,9vw,95px);
+ font-weight:900;
+ margin:20px 0;
+ text-shadow:0 0 25px #c90019;
+}
+.hero p{
+ color:#ccc;
+ font-size:16px;
+ line-height:1.8;
+}
+.btn{
+ display:inline-block;
+ background:#d0001c;
+ color:white;
+ padding:15px 28px;
+ text-decoration:none;
+ font-weight:bold;
+ margin:25px 8px 0;
+ border-radius:4px;
+ transition:.3s;
+}
+.btn:hover{
+ background:#ff1835;
+ transform:translateY(-4px);
+ box-shadow:0 0 20px #e00025;
+}
+section{
+ max-width:1100px;
+ margin:auto;
+ padding:65px 25px;
+}
+.section-title{
+ font-size:28px;
+ border-left:4px solid #ed142c;
+ padding-left:15px;
+ margin-bottom:25px;
+}
+p{color:#bbb;line-height:1.8}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:18px;
+}
+.card{
+ background:#141414;
+ border:1px solid #292929;
+ padding:25px;
+ border-radius:7px;
+ transition:.3s;
+}
+.card:hover{
+ border-color:#e00025;
+ transform:translateY(-5px);
+}
+.card h3{color:#ff263e;margin-bottom:12px}
+.card a{
+ color:#ff263e;
+ text-decoration:none;
+ display:inline-block;
+ margin-top:15px;
+ font-weight:bold;
+}
+.notice{
+ background:#19090c;
+ border:1px solid #a50018;
+ padding:22px;
+ border-radius:6px;
+}
+footer{
+ background:#101010;
+ border-top:2px solid #c90019;
+ text-align:center;
+ padding:30px;
+ color:#777;
+ font-size:12px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">YNW MELLY</div>
+<nav>
+<a href="index.html">HOME</a>
+<a href="case.html">THE CASE</a>
+<a href="prosecution.html">PROSECUTION</a>
+<a href="defense.html">DEFENSE</a>
+<a href="music.html">MUSIC</a>
+<a href="updates.html">UPDATES</a>
+</nav>
+</header>
+
+<div class="hero">
+<div class="hero-content">
+<div class="tag">THE CASE FILES</div>
+<h1>YNW MELLY</h1>
+<p>
+THE MUSIC. THE EVIDENCE. THE COURT CASE.
+<br>
+Explore the case, examine arguments from both sides,
+and discover the story behind the headlines.
+</p>
+<a class="btn" href="case.html">EXPLORE THE CASE</a>
+<a class="btn" href="music.html">LISTEN TO MUSIC</a>
+</div>
+</div>
+
+<section>
+<h2 class="section-title">WELCOME TO THE CASE FILES</h2>
+<p>
+This website documents the criminal case involving rapper
+YNW Melly, including its history, prosecution arguments,
+defense challenges, music and court developments.
+Information is organized to distinguish allegations,
+court findings and disputed claims.
+</p>
+</section>
+
+<section>
+<h2 class="section-title">EXPLORE THE FILES</h2>
+<div class="grid">
+
+<div class="card">
+<h3>01. THE CASE</h3>
+<p>Discover the background, important people and timeline.</p>
+<a href="case.html">OPEN FILE →</a>
+</div>
+
+<div class="card">
+<h3>02. PROSECUTION</h3>
+<p>Explore the prosecution's allegations and evidence.</p>
+<a href="prosecution.html">OPEN FILE →</a>
+</div>
+
+<div class="card">
+<h3>03. DEFENSE</h3>
+<p>Explore the defense's arguments and challenges to the evidence.</p>
+<a href="defense.html">OPEN FILE →</a>
+</div>
+
+<div class="card">
+<h3>04. MUSIC</h3>
+<p>Explore songs, albums and an embedded music player.</p>
+<a href="music.html">OPEN FILE →</a>
+</div>
+
+<div class="card">
+<h3>05. COURT UPDATES</h3>
+<p>Follow verified developments and court decisions.</p>
+<a href="updates.html">OPEN FILE →</a>
+</div>
+
+</div>
+</section>
+
+<section>
+<div class="notice">
+<h2 style="color:#ff263e;margin-bottom:12px">
+IMPORTANT CASE NOTICE
+</h2>
+<p>
+A not-guilty plea is not a verdict. Allegations are not
+proof of guilt. This website presents information about
+both sides fairly and does not declare guilt or innocence.
+</p>
+</div>
+</section>
+
+<footer>
+YNW MELLY — THE CASE FILES<br><br>
+INDEPENDENT INFORMATIONAL WEBSITE · NOT AN OFFICIAL COURT WEBSITE
+</footer>
+
+</body>
+</html>
